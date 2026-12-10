@@ -1,0 +1,55 @@
+git add.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color: aqua;
+    border-width: 2px;
+    
+   
+}
+
+.main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color: bisque;
+    
+    
+     
+}
+
+.contactt{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color: chocolate;
+    padding: 15%;
+    
+     
+}
+
+h1{
+    color:aqua;
+}
+
+a{
+    text-decoration: none;
+}
+nav{
+    
+    margin:5%;
+    
+}
+
+.bobby{
+    border:2px solid black;
+}
+
+.circle{
+
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border:2px solid blueviolet;
+    border-radius:50%;
+}
